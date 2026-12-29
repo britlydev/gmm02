@@ -8,6 +8,18 @@ func CanMultiply(a [][]float64, b [][]float64) bool {
 	return len(a[0]) == len(b)
 }
 
+func MultiplyScalar(x float64, a [][]float64) [][]float64 {
+	b := make([][]float64, len(a))
+	for i := 0; i < len(b); i++ {
+		b[i] = make([]float64, len(a[i]))
+		for j := 0; j < len(b[i]); j++ {
+			b[i][j] = x * a[i][j]
+		}
+	}
+
+	return b
+}
+
 func Multiply(a [][]float64, b [][]float64) [][]float64 {
 	if len(a[0]) != len(b) {
 		panic("it is impossible to multiply the matrices")
