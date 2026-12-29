@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/britlydev/gmm02/compare/v1.2.0...v2.0.0) (2026-12-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* change matrix multiplication API
+
+### Features
+
+* change matrix multiplication API ([3249f61](https://github.com/britlydev/gmm02/commit/3249f61e5aeb112038d8642894349e0de11da8f5))
+
 ## [1.2.0](https://github.com/britlydev/gmm02/compare/v1.1.0...v1.2.0) (2026-12-29)
 
 
