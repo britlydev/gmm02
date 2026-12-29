@@ -28,3 +28,20 @@ func TestMultiply(t *testing.T) {
 		t.Errorf("actual: %+v, expected: %+v\n", actual, expected)
 	}
 }
+
+func TestTransponse(t *testing.T) {
+	a := [][]float64{
+		{1.0, 2.0},
+		{3.0, 4.0},
+	}
+
+	actual := gmm02.Transponse(a)
+	expected := [][]float64{
+		{1.0, 3.0},
+		{2.0, 4.0},
+	}
+
+	if !reflect.DeepEqual(actual, expected) {
+		t.Errorf("actual: %+v, expected: %+v\n", actual, expected)
+	}
+}

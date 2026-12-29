@@ -42,3 +42,18 @@ func Multiply(a [][]float64, b [][]float64) [][]float64 {
 
 	return c
 }
+
+func Transponse(a [][]float64) [][]float64 {
+	b := make([][]float64, len(a[0]))
+	for i := 0; i < len(a[0]); i++ {
+		b[i] = make([]float64, len(a))
+	}
+
+	for i := 0; i < len(a); i++ {
+		for j := 0; j < len(a[0]); j++ {
+			b[j][i] = a[i][j]
+		}
+	}
+
+	return b
+}
