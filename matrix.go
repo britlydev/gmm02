@@ -1,5 +1,13 @@
 package gmm02
 
+func CanMultiply(a [][]float64, b [][]float64) bool {
+	if a == nil || a[0] == nil || b == nil {
+		return false
+	}
+
+	return len(a[0]) == len(b)
+}
+
 func Multiply(a [][]float64, b [][]float64) [][]float64 {
 	if len(a[0]) != len(b) {
 		panic("it is impossible to multiply the matrices")
