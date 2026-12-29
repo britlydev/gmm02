@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/britlydev/gmm02"
+	"github.com/britlydev/gmm02/v2"
 )
 
 func TestMultiply(t *testing.T) {
